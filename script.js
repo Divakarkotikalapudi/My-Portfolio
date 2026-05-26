@@ -1,14 +1,12 @@
-// Loader
+// Theme Toggle
 
-window.onload = function () {
+const themeToggle = document.getElementById("theme-toggle");
 
-  const loader = document.getElementById("loader");
+themeToggle.addEventListener("click", () => {
 
-  if (loader) {
-    loader.style.display = "none";
-  }
+  document.body.classList.toggle("light-theme");
 
-};
+});
 
 // Mobile Menu
 
@@ -22,34 +20,7 @@ menuBtn.addEventListener("click", () => {
 
 });
 
-// Theme Toggle
-
-const themeToggle = document.getElementById("theme-toggle");
-
-themeToggle.addEventListener("click", () => {
-
-  document.body.classList.toggle("light-theme");
-
-});
-
-// Scroll Progress Bar
-
-window.addEventListener("scroll", () => {
-
-  const scrollTop = document.documentElement.scrollTop;
-
-  const scrollHeight =
-    document.documentElement.scrollHeight -
-    document.documentElement.clientHeight;
-
-  const progress = (scrollTop / scrollHeight) * 100;
-
-  document.getElementById("progress-bar").style.width =
-    progress + "%";
-
-});
-
-// Typing Effect
+// Typing Animation
 
 const typingText = [
   "Aspiring Python Developer",
