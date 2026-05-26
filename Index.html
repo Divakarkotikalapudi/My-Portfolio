@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Divakar Kotikalapudi | Portfolio</title>
+
+  <meta name="description"
+    content="Professional portfolio of Divakar Kotikalapudi - Aspiring Python Developer and Front-End Developer." />
+
+  <meta name="keywords"
+    content="Divakar Kotikalapudi, Python Developer, Frontend Developer, Portfolio, HTML CSS JavaScript" />
+
+  <meta name="author" content="Divakar Kotikalapudi" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Loader -->
+
+  <div class="loader" id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Scroll Progress -->
+
+  <div id="progress-bar"></div>
+
+  <!-- Header -->
+
+  <header class="header">
+    <nav class="navbar container">
+
+      <a href="#" class="logo">Divakar.</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- Hero -->
+
+  <section class="hero section" id="home">
+
+    <div class="container hero-container">
+
+      <div class="hero-content">
+
+        <p class="hero-subtitle">Hello, I'm</p>
+
+        <h1>Divakar Kotikalapudi</h1>
+
+        <h2>
+          <span id="typing"></span>
+        </h2>
+
+        <p class="hero-description">
+          Passionate ECE student learning Python development,
+          front-end technologies, Git/GitHub, and modern web development.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="assets/resume.pdf" class="btn primary-btn" download>
+            Download Resume
+          </a>
+
+          <a href="#contact" class="btn secondary-btn">
+            Contact Me
+          </a>
+
+        </div>
+
+        <div class="social-links">
+
+          <a href="#" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a href="#" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+
+        <img src="assets/profile.jpg" alt="Divakar Profile Image" />
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+
+  <section class="about section" id="about">
+
+    <div class="container">
+
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-card">
+
+        <p>
+          I am an Electronics and Communication Engineering student
+          passionate about software development and AI technologies.
+          Currently learning Python, front-end development,
+          Git/GitHub, and modern web technologies.
+        </p>
+
+        <p>
+          My goal is to build scalable applications, improve problem-solving
+          skills, and contribute to impactful real-world projects.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+
+  <section class="skills section" id="skills">
+
+    <div class="container">
+
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>HTML5</h3>
+          <div class="progress">
+            <span style="width: 90%"></span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>CSS3</h3>
+          <div class="progress">
+            <span style="width: 85%"></span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <div class="progress">
+            <span style="width: 75%"></span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Python</h3>
+          <div class="progress">
+            <span style="width: 80%"></span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Git & GitHub</h3>
+          <div class="progress">
+            <span style="width: 70%"></span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Basic React</h3>
+          <div class="progress">
+            <span style="width: 60%"></span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section class="projects section" id="projects">
+
+    <div class="container">
+
+      <h2 class="section-title">Projects</h2>
+
+      <div class="filter-buttons">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card python">
+          <h3>Student Management System</h3>
+          <p>
+            Python-based project for managing student records and operations.
+          </p>
+
+          <div class="tech-tags">
+            <span>Python</span>
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn small-btn">Live Demo</a>
+            <a href="#" class="btn small-btn">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card python">
+          <h3>Weather App</h3>
+          <p>
+            Weather application using API integration and responsive UI.
+          </p>
+
+          <div class="tech-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn small-btn">Live Demo</a>
+            <a href="#" class="btn small-btn">GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card web">
+          <h3>Portfolio Website</h3>
+
+          <p>
+            Modern responsive portfolio website with animations and dark mode.
+          </p>
+
+          <div class="tech-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-buttons">
+            <a href="#" class="btn small-btn">Live Demo</a>
+            <a href="#" class="btn small-btn">GitHub</a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Experience -->
+
+  <section class="experience section" id="experience">
+
+    <div class="container">
+
+      <h2 class="section-title">Internships & Experience</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-card">
+          <h3>Deloitte Data Analytics Virtual Experience</h3>
+          <p>
+            Completed practical analytics tasks and business insights projects.
+          </p>
+        </div>
+
+        <div class="timeline-card">
+          <h3>AI/ML Virtual Internship - Edu Skills</h3>
+          <p>
+            Learned fundamentals of Artificial Intelligence and Machine Learning.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Education -->
+
+  <section class="education section" id="education">
+
+    <div class="container">
+
+      <h2 class="section-title">Education</h2>
+
+      <div class="education-grid">
+
+        <div class="edu-card">
+          <h3>Gayatri Vidya Parishad College of Engineering</h3>
+          <p>B.Tech - Electronics and Communication Engineering</p>
+          <p>CGPA: 8.46</p>
+        </div>
+
+        <div class="edu-card">
+          <h3>Intermediate Education</h3>
+          <p>MPC Stream</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section class="contact section" id="contact">
+
+    <div class="container">
+
+      <h2 class="section-title">Contact Me</h2>
+
+      <form class="contact-form"
+        action="https://formsubmit.co/divakarkotikalapudi1@gmail.com"
+        method="POST">
+
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="form-group">
+
+          <label for="name">Name</label>
+
+          <input type="text"
+            id="name"
+            name="name"
+            required
+            aria-required="true" />
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="email">Email</label>
+
+          <input type="email"
+            id="email"
+            name="email"
+            required
+            aria-required="true" />
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="message">Message</label>
+
+          <textarea id="message"
+            name="message"
+            rows="6"
+            required
+            aria-required="true"></textarea>
+
+        </div>
+
+        <button type="submit" class="btn primary-btn">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <p>Email: divakarkotikalapudi1@gmail.com</p>
+
+      <div class="footer-links">
+
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+
+      </div>
+
+      <p>
+        © 2026 Divakar Kotikalapudi. All Rights Reserved.
+      </p>
+
+      <button id="top-btn" aria-label="Back To Top">
+        ↑
+      </button>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
