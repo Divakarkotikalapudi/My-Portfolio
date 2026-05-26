@@ -1,57 +1,25 @@
 // Loader
 
-window.addEventListener("load", () => {
-  document.getElementById("loader").style.display = "none";
-});
+window.onload = function () {
 
-// Typing Animation
+  const loader = document.getElementById("loader");
 
-const typing = document.getElementById("typing");
-
-const words = [
-  "Aspiring Python Developer",
-  "Front-End Developer",
-  "ECE Student"
-];
-
-let wordIndex = 0;
-let charIndex = 0;
-let currentWord = "";
-let isDeleting = false;
-
-function typeEffect() {
-
-  currentWord = words[wordIndex];
-
-  if (!isDeleting) {
-    typing.textContent = currentWord.substring(0, charIndex++);
-  } else {
-    typing.textContent = currentWord.substring(0, charIndex--);
+  if (loader) {
+    loader.style.display = "none";
   }
 
-  if (!isDeleting && charIndex === currentWord.length + 1) {
-    isDeleting = true;
-    setTimeout(typeEffect, 1000);
-    return;
-  }
-
-  if (isDeleting && charIndex === 0) {
-    isDeleting = false;
-    wordIndex = (wordIndex + 1) % words.length;
-  }
-
-  setTimeout(typeEffect, isDeleting ? 50 : 100);
-}
-
-typeEffect();
+};
 
 // Mobile Menu
 
 const menuBtn = document.getElementById("menu-btn");
+
 const navLinks = document.getElementById("nav-links");
 
 menuBtn.addEventListener("click", () => {
+
   navLinks.classList.toggle("active");
+
 });
 
 // Theme Toggle
@@ -59,10 +27,12 @@ menuBtn.addEventListener("click", () => {
 const themeToggle = document.getElementById("theme-toggle");
 
 themeToggle.addEventListener("click", () => {
+
   document.body.classList.toggle("light-theme");
+
 });
 
-// Scroll Progress
+// Scroll Progress Bar
 
 window.addEventListener("scroll", () => {
 
@@ -76,77 +46,49 @@ window.addEventListener("scroll", () => {
 
   document.getElementById("progress-bar").style.width =
     progress + "%";
-});
-
-// Back To Top
-
-document.getElementById("top-btn").addEventListener("click", () => {
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
 
 });
 
-// Active Navbar
+// Typing Effect
 
-const sections = document.querySelectorAll("section");
-const navItems = document.querySelectorAll(".nav-links a");
+const typingText = [
+  "Aspiring Python Developer",
+  "Front-End Developer",
+  "ECE Student"
+];
 
-window.addEventListener("scroll", () => {
+let count = 0;
 
-  let current = "";
+let index = 0;
 
-  sections.forEach(section => {
+let currentText = "";
 
-    const sectionTop = section.offsetTop;
+let letter = "";
 
-    if (pageYOffset >= sectionTop - 200) {
-      current = section.getAttribute("id");
-    }
+(function type() {
 
-  });
+  if (count === typingText.length) {
+    count = 0;
+  }
 
-  navItems.forEach(link => {
+  currentText = typingText[count];
 
-    link.classList.remove("active");
+  letter = currentText.slice(0, ++index);
 
-    if (link.getAttribute("href").includes(current)) {
-      link.classList.add("active");
-    }
+  document.getElementById("typing").textContent = letter;
 
-  });
+  if (letter.length === currentText.length) {
 
-});
+    count++;
 
-// Project Filter
+    index = 0;
 
-const filterButtons = document.querySelectorAll(".filter-btn");
-const projectCards = document.querySelectorAll(".project-card");
+    setTimeout(type, 1000);
 
-filterButtons.forEach(button => {
+  } else {
 
-  button.addEventListener("click", () => {
+    setTimeout(type, 100);
 
-    document
-      .querySelector(".filter-btn.active")
-      .classList.remove("active");
+  }
 
-    button.classList.add("active");
-
-    const filter = button.dataset.filter;
-
-    projectCards.forEach(card => {
-
-      if (filter === "all" || card.classList.contains(filter)) {
-        card.style.display = "block";
-      } else {
-        card.style.display = "none";
-      }
-
-    });
-
-  });
-
-});
+})();
